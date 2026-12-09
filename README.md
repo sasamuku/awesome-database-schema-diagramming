@@ -103,6 +103,17 @@ A curated list of tools for database schema visualization, modeling, and diagram
 - **Pricing**: Free, Paid (user-based pricing), Enterprise
 - **Import/Export**: SQL DDL, YAML, Confluence, Jira integration
 
+### [AIDrawTool](https://aidrawtool.com/er-diagram-generator)
+- **Features**: Browser-based Crow's Foot ER, Chen ER, and Entity Attributes from a shared semantic model; local MySQL DDL parsing (zero server storage)
+- **DSL**: MySQL CREATE TABLE DDL
+- **Schema Import**: MySQL DDL, `.sql`, plain text
+- **Schema Export**: PNG (free with watermark), SVG & Draw.io XML (paid pass/Pro), JSON project
+- **Database Connection**: Not supported (browser-only parsing)
+- **Collaboration**: Not supported
+- **Visualization**: Crow's Foot notation, Chen notation, Entity Attributes
+- **Pricing**: Free (watermarked PNG: 3/day guest, 8/day signed in), Paid ($2.99 7-Day Pass / Pro)
+- **Import/Export**: MySQL DDL, PNG, SVG, Draw.io XML (.drawio), JSON
+
 ## DSLs
 
 ### [AML (Azimutt Markup Language)](https://azimutt.app/docs/aml)
